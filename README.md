@@ -14,9 +14,10 @@ replacing the original, incredibly buggy, Perl implementation.
 - Download quotes from Goodreads author pages
 - Automatically follow multi-page quote collections
 - Resume or stop at arbitrary page numbers
-- Optional: quote language filtering
-            ASCII transliteration 
-            Unicode punctuation normalization
+- **Optional**
+  - Quote language filtering
+  - ASCII transliteration
+  - Unicode punctuation normalization
 - If `strfile` is available, automatic fortune database generation
 - Configurable delay between page requests (default: 5 seconds)
 
